@@ -1,0 +1,135 @@
+:root {
+    --primary-color: #d35400; /* Naranja tierra de la imagen */
+    --secondary-color: #2e86ab;
+    --bg-gradient: #7d7fd9;    /* Color de fondo sólido/suave de la imagen */
+    --accent-color: #fdfdfd;   /* Blanco puro para la caja */
+    --text-color: #1a4d4a;     /* Verde oscuro para el título */
+    --text-muted: #7f8c8d;     /* Gris para el subtítulo */
+    --border-radius: 15px;     /* Bordes más redondeados como en la imagen */
+    --box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-gradient); /* Color sólido según la imagen */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #134052;
+
+}
+
+.login-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background-color: var(--primary-color);
+    background: #134052;
+    background: linear-gradient(90deg, rgba(19, 64, 82, 1) 0%, rgba(105, 199, 146, 1) 100%, rgba(237, 221, 83, 1) 100%);
+}
+
+.login-box {
+    background-color: var(--accent-color);
+    padding: 40px; 
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    width: 100%; 
+    max-width: 400px;
+    text-align: center; /* este afecta al texto dentro del login-box */
+}
+
+/* Contenedor del Logo */
+.login-logo {
+    font-size: 3.5rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.login-box h1 {
+    color: var(--text-color);
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.login-box h2 {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin-bottom: 30px;
+    text-transform: capitalize;
+}
+
+/* Formulario */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    text-align: left; /* Las etiquetas alineadas a la izquierda */
+}
+
+.login-form label {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #2d3142;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.login-form input {
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #dcdde1;
+    border-radius: 8px;
+    background-color: #f1f2f6; /* Fondo grisáceo de los inputs en la imagen */
+    width: 100%;
+    font-size: 0.95rem;
+    outline: none;
+    transition: var(--transition);
+}
+
+.login-form input:focus {
+    border-color: var(--bg-gradient);
+    background-color: #fff;
+}
+
+/* Botón Naranja */
+.login-form button {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-top: 10px;
+    transition: var(--transition);
+    text-transform: none;
+}
+
+.login-form button:hover {
+    background-color: #e67e22;
+    transform: translateY(-1px);
+}
+
+/* Footer de la caja */
+.login-box::after {
+    content: "Versión 1.0.0 - Sistema de Gestión de Restaurantes";
+    display: block;
+    margin-top: 30px;
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
